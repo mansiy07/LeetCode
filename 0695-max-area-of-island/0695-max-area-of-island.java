@@ -1,14 +1,14 @@
 class Solution {
     int dr[]={-1,1,0,0};
     int dc[]={0,0,-1,1};
-    int dfs(int[][] grid,int r,int c){
-        if(r<0||c<0||r>=grid.length||c>=grid[0].length||grid[r][c]==0){
+    public int dfs(int grid[][],int ni,int nj){
+        if(ni<0||nj<0||ni>=grid.length||nj>=grid[0].length||grid[ni][nj]==0){
             return 0;
         }
-        grid[r][c]=0;
+        grid[ni][nj]=0;
         int area=1;
         for(int i=0;i<4;i++){
-            area+=dfs(grid,r+dr[i],c+dc[i]);
+            area+=dfs(grid,ni+dr[i],nj+dc[i]);
         }
         return area;
     }
