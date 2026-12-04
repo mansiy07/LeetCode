@@ -1,23 +1,24 @@
 class Solution{
-    public int numIslands(char[][] grid){
+    public int numIslands(char[][]grid){
         int n=grid.length,m=grid[0].length,count=0;
         for(int i=0;i<n;i++){
             for(int j=0;j<m;j++){
                 if(grid[i][j]=='1'){
                     count++;
-                    dfs(grid,i,j);
+                    dfs(i,j,grid);
                 }
             }
         }
         return count;
     }
-    void dfs(char[][] grid,int r,int c){
+    public void dfs(int i,int j,char[][]grid){
         int n=grid.length,m=grid[0].length;
-        if(r<0||c<0||r>=n||c>=m||grid[r][c]=='0') return;
-        grid[r][c]='0';
-        dfs(grid,r-1,c);
-        dfs(grid,r+1,c);
-        dfs(grid,r,c-1);
-        dfs(grid,r,c+1);
+        if(i<0||j<0||i>=n||j>=m||grid[i][j]=='0')
+            return;
+        grid[i][j]='0';
+        dfs(i+1,j,grid);
+        dfs(i-1,j,grid);
+        dfs(i,j+1,grid);
+        dfs(i,j-1,grid);
     }
 }
