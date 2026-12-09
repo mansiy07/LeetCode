@@ -1,5 +1,5 @@
 class Solution {
-    public int fxn(int[] nums,int val,int i,int j) {
+    public static int fxn(int[] nums,int val,int i,int j) {
         if(i==nums.length) return j;
         if(nums[i]!=val) {
             nums[j]=nums[i];
