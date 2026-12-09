@@ -430,6 +430,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0222-count-complete-tree-nodes](https://github.com/mansiy07/LeetCode/tree/master/0222-count-complete-tree-nodes) |
 | [0231-power-of-two](https://github.com/mansiy07/LeetCode/tree/master/0231-power-of-two) |
 | [0338-counting-bits](https://github.com/mansiy07/LeetCode/tree/master/0338-counting-bits) |
+| [0342-power-of-four](https://github.com/mansiy07/LeetCode/tree/master/0342-power-of-four) |
 | [1386-cinema-seat-allocation](https://github.com/mansiy07/LeetCode/tree/master/1386-cinema-seat-allocation) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/mansiy07/LeetCode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/mansiy07/LeetCode/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
@@ -553,6 +554,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/mansiy07/LeetCode/tree/master/0231-power-of-two) |
 | [0279-perfect-squares](https://github.com/mansiy07/LeetCode/tree/master/0279-perfect-squares) |
 | [0326-power-of-three](https://github.com/mansiy07/LeetCode/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/mansiy07/LeetCode/tree/master/0342-power-of-four) |
 | [0343-integer-break](https://github.com/mansiy07/LeetCode/tree/master/0343-integer-break) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/mansiy07/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/mansiy07/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -824,6 +826,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/mansiy07/LeetCode/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/mansiy07/LeetCode/tree/master/0234-palindrome-linked-list) |
 | [0326-power-of-three](https://github.com/mansiy07/LeetCode/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/mansiy07/LeetCode/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/mansiy07/LeetCode/tree/master/0509-fibonacci-number) |
 | [2487-remove-nodes-from-linked-list](https://github.com/mansiy07/LeetCode/tree/master/2487-remove-nodes-from-linked-list) |
 | [3483-unique-3-digit-even-numbers](https://github.com/mansiy07/LeetCode/tree/master/3483-unique-3-digit-even-numbers) |
