@@ -1,31 +1,37 @@
 class Solution {
-    public int findNumberOfLIS(int[] arr){
-        int n=arr.length;
-        int dp[]=new int[n];
-        int count[]=new int[n];
-        Arrays.fill(dp, 1);
-        Arrays.fill(count,1);
-        int maxCount=1;
-        for(int i=0;i<n;i++){
-            for(int j=0;j<i;j++){
-                if(arr[j]<arr[i]){
-                    if(dp[j]+1>dp[i]){
-                        dp[i]=dp[j]+1;
-                        count[i]=count[j];
-                    }
-                    else if(dp[j]+1==dp[i]){
-                        count[i]+=count[j];
-                    }
+    int len[],count[];
+    public int fxn(int nums[],int i){
+        if(len[i]!=0) return len[i];
+        len[i]=1;
+        count[i]=1;
+        for(int j=0;j<i;j++){
+            if(nums[i]>nums[j]){
+                int x=1+fxn(nums,j);
+                if(x>len[i]){
+                    len[i]=x;
+                    count[i]=count[j];
+                }
+                else if(x==len[i]){
+                    count[i]+=count[j];
                 }
             }
-            maxCount=Math.max(maxCount,dp[i]);
         }
-        int finalCount=0;
+        return len[i];
+    }
+    public int findNumberOfLIS(int[] nums) {
+        int n=nums.length;
+        len=new int[n];
+        count=new int[n];
+        int max=0;
         for(int i=0;i<n;i++){
-            if(dp[i]==maxCount){
-                finalCount+=count[i];
+            max=Math.max(max,fxn(nums,i));
+        }
+        int ans=0;
+        for(int i=0;i<n;i++){
+            if(len[i]==max){
+                ans+=count[i];
             }
         }
-        return finalCount;
+        return ans;
     }
 }
