@@ -579,6 +579,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0096-unique-binary-search-trees](https://github.com/mansiy07/LeetCode/tree/master/0096-unique-binary-search-trees) |
 | [0189-rotate-array](https://github.com/mansiy07/LeetCode/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/mansiy07/LeetCode/tree/master/0231-power-of-two) |
+| [0233-number-of-digit-one](https://github.com/mansiy07/LeetCode/tree/master/0233-number-of-digit-one) |
 | [0279-perfect-squares](https://github.com/mansiy07/LeetCode/tree/master/0279-perfect-squares) |
 | [0326-power-of-three](https://github.com/mansiy07/LeetCode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/mansiy07/LeetCode/tree/master/0342-power-of-four) |
@@ -641,6 +642,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/mansiy07/LeetCode/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0198-house-robber](https://github.com/mansiy07/LeetCode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/mansiy07/LeetCode/tree/master/0213-house-robber-ii) |
+| [0233-number-of-digit-one](https://github.com/mansiy07/LeetCode/tree/master/0233-number-of-digit-one) |
 | [0279-perfect-squares](https://github.com/mansiy07/LeetCode/tree/master/0279-perfect-squares) |
 | [0300-longest-increasing-subsequence](https://github.com/mansiy07/LeetCode/tree/master/0300-longest-increasing-subsequence) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/mansiy07/LeetCode/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
@@ -864,6 +866,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0203-remove-linked-list-elements](https://github.com/mansiy07/LeetCode/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/mansiy07/LeetCode/tree/master/0206-reverse-linked-list) |
 | [0231-power-of-two](https://github.com/mansiy07/LeetCode/tree/master/0231-power-of-two) |
+| [0233-number-of-digit-one](https://github.com/mansiy07/LeetCode/tree/master/0233-number-of-digit-one) |
 | [0234-palindrome-linked-list](https://github.com/mansiy07/LeetCode/tree/master/0234-palindrome-linked-list) |
 | [0326-power-of-three](https://github.com/mansiy07/LeetCode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/mansiy07/LeetCode/tree/master/0342-power-of-four) |
