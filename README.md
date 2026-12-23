@@ -1036,6 +1036,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0595-big-countries](https://github.com/mansiy07/LeetCode/tree/master/0595-big-countries) |
 | [0596-classes-with-at-least-5-students](https://github.com/mansiy07/LeetCode/tree/master/0596-classes-with-at-least-5-students) |
 | [0619-biggest-single-number](https://github.com/mansiy07/LeetCode/tree/master/0619-biggest-single-number) |
+| [1084-sales-analysis-iii](https://github.com/mansiy07/LeetCode/tree/master/1084-sales-analysis-iii) |
 | [1174-immediate-food-delivery-ii](https://github.com/mansiy07/LeetCode/tree/master/1174-immediate-food-delivery-ii) |
 | [1193-monthly-transactions-i](https://github.com/mansiy07/LeetCode/tree/master/1193-monthly-transactions-i) |
 | [1280-students-and-examinations](https://github.com/mansiy07/LeetCode/tree/master/1280-students-and-examinations) |
