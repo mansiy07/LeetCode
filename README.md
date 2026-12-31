@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0230-kth-smallest-element-in-a-bst](https://github.com/mansiy07/LeetCode/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/mansiy07/LeetCode/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0240-search-a-2d-matrix-ii](https://github.com/mansiy07/LeetCode/tree/master/0240-search-a-2d-matrix-ii) |
+| [0268-missing-number](https://github.com/mansiy07/LeetCode/tree/master/0268-missing-number) |
 | [0300-longest-increasing-subsequence](https://github.com/mansiy07/LeetCode/tree/master/0300-longest-increasing-subsequence) |
 | [0354-russian-doll-envelopes](https://github.com/mansiy07/LeetCode/tree/master/0354-russian-doll-envelopes) |
 | [0501-find-mode-in-binary-search-tree](https://github.com/mansiy07/LeetCode/tree/master/0501-find-mode-in-binary-search-tree) |
@@ -191,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/mansiy07/LeetCode/tree/master/0238-product-of-array-except-self) |
 | [0239-sliding-window-maximum](https://github.com/mansiy07/LeetCode/tree/master/0239-sliding-window-maximum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/mansiy07/LeetCode/tree/master/0240-search-a-2d-matrix-ii) |
+| [0268-missing-number](https://github.com/mansiy07/LeetCode/tree/master/0268-missing-number) |
 | [0300-longest-increasing-subsequence](https://github.com/mansiy07/LeetCode/tree/master/0300-longest-increasing-subsequence) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/mansiy07/LeetCode/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0322-coin-change](https://github.com/mansiy07/LeetCode/tree/master/0322-coin-change) |
@@ -311,6 +313,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/mansiy07/LeetCode/tree/master/0142-linked-list-cycle-ii) |
 | [0169-majority-element](https://github.com/mansiy07/LeetCode/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/mansiy07/LeetCode/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/mansiy07/LeetCode/tree/master/0268-missing-number) |
 | [0387-first-unique-character-in-a-string](https://github.com/mansiy07/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/mansiy07/LeetCode/tree/master/0389-find-the-difference) |
 | [0451-sort-characters-by-frequency](https://github.com/mansiy07/LeetCode/tree/master/0451-sort-characters-by-frequency) |
@@ -405,6 +408,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/mansiy07/LeetCode/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/mansiy07/LeetCode/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/mansiy07/LeetCode/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/mansiy07/LeetCode/tree/master/0268-missing-number) |
 | [0324-wiggle-sort-ii](https://github.com/mansiy07/LeetCode/tree/master/0324-wiggle-sort-ii) |
 | [0354-russian-doll-envelopes](https://github.com/mansiy07/LeetCode/tree/master/0354-russian-doll-envelopes) |
 | [0368-largest-divisible-subset](https://github.com/mansiy07/LeetCode/tree/master/0368-largest-divisible-subset) |
@@ -468,6 +472,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0191-number-of-1-bits](https://github.com/mansiy07/LeetCode/tree/master/0191-number-of-1-bits) |
 | [0222-count-complete-tree-nodes](https://github.com/mansiy07/LeetCode/tree/master/0222-count-complete-tree-nodes) |
 | [0231-power-of-two](https://github.com/mansiy07/LeetCode/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/mansiy07/LeetCode/tree/master/0268-missing-number) |
 | [0338-counting-bits](https://github.com/mansiy07/LeetCode/tree/master/0338-counting-bits) |
 | [0342-power-of-four](https://github.com/mansiy07/LeetCode/tree/master/0342-power-of-four) |
 | [0389-find-the-difference](https://github.com/mansiy07/LeetCode/tree/master/0389-find-the-difference) |
@@ -605,6 +610,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/mansiy07/LeetCode/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/mansiy07/LeetCode/tree/master/0231-power-of-two) |
 | [0233-number-of-digit-one](https://github.com/mansiy07/LeetCode/tree/master/0233-number-of-digit-one) |
+| [0268-missing-number](https://github.com/mansiy07/LeetCode/tree/master/0268-missing-number) |
 | [0279-perfect-squares](https://github.com/mansiy07/LeetCode/tree/master/0279-perfect-squares) |
 | [0326-power-of-three](https://github.com/mansiy07/LeetCode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/mansiy07/LeetCode/tree/master/0342-power-of-four) |
